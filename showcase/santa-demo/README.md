@@ -61,7 +61,7 @@ Modify Santa's personality, visuals, and workflows to create your own version of
 
 **What exactly is a Tavus Persona?**
 
-A [Tavus Persona](https://docs.tavus.io/sections/conversational-video-interface/creating-a-persona) is a customizable AI character that defines the behavior, voice, and appearance of your digital agent. By specifying attributes such as the system prompt, context, and layers—including language models (LLMs) and text-to-speech (TTS) engines—you can tailor the Persona to fit specific roles, like a storyteller or customer service representative. This flexibility allows developers to create engaging, context-aware interactions within their applications. 
+Tavus now calls a Persona a [PAL (Personified Application Layer)](https://docs.tavus.io/sections/conversational-video-interface/pal/what-is-a-pal). The PAL configures behavior and pipeline layers, while its Face and Voice determine appearance and speech. You can still customize the character for a specific role. For new PALs, follow the [Create PAL API reference](https://docs.tavus.io/api-reference/pals/create-pal), which requires a `default_face_id`. The existing Santa demo uses the legacy `persona_id` request field in [`src/api/createConversation.ts`](./src/api/createConversation.ts); Tavus documents that field as a supported compatibility alias, so you can use your PAL ID there without having to rewrite the demo.
 
 **With Tavus's APIs, you can:**
 
@@ -106,5 +106,5 @@ Customize your webhook's setting to change Santa's personality personalize the g
 - [Developer Documentation](https://docs.tavus.io/)  
 - [API Reference](https://docs.tavus.io/api-reference/)
 - [Tavus Platform](https://platform.tavus.io/)  
-- [Creating a Persona](https://docs.tavus.io/sections/conversational-video-interface/creating-a-persona)
+- [PAL customization overview](https://docs.tavus.io/sections/conversational-video-interface/pal/overview)
 - [Daily React Reference](https://docs.daily.co/reference/daily-react)
